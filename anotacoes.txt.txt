@@ -1,1 +1,2 @@
 o capitalismo produziu o git porque humanos esquecem arquivos
+git é surpreendentemente menos assustador do que parecia
